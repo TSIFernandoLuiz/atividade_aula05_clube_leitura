@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Círculo de Leitura - Grandes Autores</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✒️</text></svg>">
+
+    <style>
+        :root {
+            --fundo: #f4f1ea;
+            --titulo: #4a3728;
+            --texto: #5d4a3b;
+            --detalhe: #8b5e3c;
+            --hover: #b08968;
+        }
+
+        body {
+            background-color: var(--fundo);
+            color: var(--texto);
+            font-family: 'Trebuchet MS', sans-serif;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px double var(--detalhe);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Georgia', serif;
+            color: var(--titulo);
+        }
+
+        nav {
+            background-color: var(--titulo);
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        nav a {
+            color: var(--fundo);
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--hover); }
+
+        .bio-card {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            border-left: 5px solid var(--detalhe);
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.05);
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        .categoria-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--detalhe);
+            font-weight: bold;
+        }
+
+        h3 { margin: 5px 0 15px 0; font-size: 1.6rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mestres da Escrita</h1>
+        <p style="text-align: center;"><em>Conheça as mentes por trás das obras que amamos.</em></p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Início</a>
+        <a href="livros.html">Livros</a>
+        <a href="resenhas.html">Resenhas</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+
+    <main>
+        <div class="bio-card">
+            <span class="categoria-label">Clássicos Essenciais</span>
+            <h3>Machado de Assis</h3>
+            <p>Brasileiro, fundador da Academia Brasileira de Letras. Conhecido por seu realismo psicológico e ironia fina em obras como <em>Dom Casmurro</em>.</p>
+        </div>
+
+        <div class="bio-card">
+            <span class="categoria-label">Clássicos Essenciais</span>
+            <h3>Fiódor Dostoiévski</h3>
+            <p>Escritor russo que explorou as profundezas da alma humana e dilemas existenciais. Sua obra-prima <em>Crime e Castigo</em> é um marco da literatura mundial.</p>
+        </div>
+
+        <div class="bio-card">
+            <span class="categoria-label">Distopias</span>
+            <h3>George Orwell</h3>
+            <p>Britânico, mestre da sátira política. Criou conceitos como o "Grande Irmão" em <em>1984</em>, alertando sobre regimes autoritários e vigilância.</p>
+        </div>
+
+        <div class="bio-card">
+            <span class="categoria-label">Distopias</span>
+            <h3>Aldous Huxley</h3>
+            <p>Autor inglês famoso por <em>Admirável Mundo Novo</em>, onde previu uma sociedade dominada pela tecnologia, condicionamento genético e prazer vazio.</p>
+        </div>
+
+        <div class="bio-card">
+            <span class="categoria-label">Nacionais Contemporâneos</span>
+            <h3>Itamar Vieira Junior</h3>
+            <p>Geógrafo e escritor baiano. Ganhou o mundo com <em>Torto Arado</em>, um romance poderoso sobre terra, ancestralidade e resistência no sertão.</p>
+        </div>
+
+        <div class="bio-card">
+            <span class="categoria-label">Nacionais Contemporâneos</span>
+            <h3>Carolina Maria de Jesus</h3>
+            <p>Uma das vozes mais importantes do Brasil. Em <em>Quarto de Despejo</em>, relatou com crueza e poesia sua vida como catadora de papel na favela.</p>
+        </div>
+
+        <div class="bio-card">
+            <span class="categoria-label">Ficção e Fantasia</span>
+            <h3>J.R.R. Tolkien</h3>
+            <p>O "pai" da fantasia moderna. Filólogo e professor, criou todo o universo da Terra Média, com línguas e mitologias próprias em <em>O Senhor dos Anéis</em>.</p>
+        </div>
+
+        <div class="bio-card">
+            <span class="categoria-label">Ficção e Fantasia</span>
+            <h3>J.K. Rowling</h3>
+            <p>Autora britânica que redefiniu a literatura infanto-juvenil com a saga <em>Harry Potter</em>, unindo magia a temas complexos como luto e coragem.</p>
+        </div>
+
+        <div class="bio-card">
+            <span class="categoria-label">Ficção e Fantasia</span>
+            <h3>George R.R. Martin</h3>
+            <p>Chamado de "Tolkien americano", é o criador de <em>As Crônicas de Gelo e Fogo</em>. Revolucionou a fantasia com realismo político e personagens cinzentos.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p style="text-align: center;"> 📚 &copy; 2026 - Círculo de Leitura. Todos os direitos reservados. 📚</p>
+    </footer>
+
+</body>
+</html>

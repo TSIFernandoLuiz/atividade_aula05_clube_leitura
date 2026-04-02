@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Círculo de Leitura - Contato e Localização</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📍</text></svg>">
+
+    <style>
+        :root {
+            --fundo: #f4f1ea;
+            --titulo: #4a3728;
+            --texto: #5d4a3b;
+            --detalhe: #8b5e3c;
+            --hover: #b08968;
+        }
+
+        body {
+            background-color: var(--fundo);
+            color: var(--texto);
+            font-family: 'Trebuchet MS', sans-serif;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px double var(--detalhe);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Georgia', serif;
+            color: var(--titulo);
+        }
+
+        nav {
+            background-color: var(--titulo);
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        nav a {
+            color: var(--fundo);
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--hover); }
+
+        p { text-align: justify; }
+
+        .contato-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.05);
+            display: block; 
+        }
+
+        .info-bloco {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed var(--hover);
+        }
+
+        .info-bloco:last-child { border-bottom: none; }
+
+        .dia-semana {
+            font-weight: bold;
+            color: var(--detalhe);
+            display: inline-block;
+            width: 140px;
+        }
+
+        .redes-sociais a {
+            display: inline-block;
+            background-color: var(--detalhe);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-right: 10px;
+            margin-top: 10px;
+            transition: background 0.5s;
+        }
+
+        .redes-sociais a:hover {
+            background-color: var(--titulo);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Junte-se ao Círculo de Leitura</h1>
+        <p style="text-align: center;"><em>Tire suas dúvidas ou venha nos visitar para um café e uma boa conversa.</em></p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Início</a>
+        <a href="livros.html">Livros</a>
+        <a href="autores.html">Autores</a>
+        <a href="resenhas.html">Resenhas</a>
+    </nav>
+
+    <main class="contato-container">
+        
+        <section class="info-bloco">
+            <h2>Onde Estamos</h2>
+            <p>Rua dos Escritores, nº 1984 - Bairro Literário<br>
+            Cidade das Letras, CEP: 12345-678</p>
+            <p><em>(Ponto de referência: Ao lado da antiga Biblioteca Central)</em></p>
+        </section>
+
+        <section class="info-bloco">
+            <h2>Horários de Encontro</h2>
+            <p><span class="dia-semana">Segunda a Sexta:</span> 09h às 18h</p>
+            <p><span class="dia-semana">Sábados:</span> 10h às 14h (Clube de Debates)</p>
+            <p><span class="dia-semana">Domingos:</span> Fechado para leitura externa</p>
+        </section>
+
+        <section class="info-bloco">
+            <h2>Fale Conosco</h2>
+            <p>E-mail: contato@circulodeleitura.com.br</p>
+            <p>Telefone: (00) 98765-4321</p>
+            
+            <div class="redes-sociais">
+                <h3>Siga nosso Mural:</h3>
+                <a href="#">Instagram</a>
+                <a href="#">Goodreads</a>
+                <a href="#">WhatsApp</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p style="text-align: center;"> 📚 &copy; 2026 - Círculo de Leitura. Todos os direitos reservados. 📚</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Círculo de Leitura - Resenhas dos Alunos</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💬</text></svg>">
+
+    <style>
+        :root {
+            --fundo: #f4f1ea;
+            --titulo: #4a3728;
+            --texto: #5d4a3b;
+            --detalhe: #8b5e3c;
+            --hover: #b08968;
+        }
+
+        body {
+            background-color: var(--fundo);
+            color: var(--texto);
+            font-family: 'Trebuchet MS', sans-serif;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px double var(--detalhe);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Georgia', serif;
+            color: var(--titulo);
+        }
+
+        nav {
+            background-color: var(--titulo);
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        nav a {
+            color: var(--fundo);
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--hover); }
+
+        p { text-align: justify; }
+
+        .resenha-card {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 4px 4px 10px rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        .resenha-card::before {
+            content: "“";
+            font-family: 'Georgia', serif;
+            font-size: 4rem;
+            color: var(--fundo);
+            position: absolute;
+            top: -10px;
+            left: 10px;
+        }
+
+        .autor-resenha {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: var(--detalhe);
+            text-align: right;
+            font-size: 0.9rem;
+        }
+
+        .livro-citado {
+            font-style: italic;
+            color: var(--titulo);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Vozes do Círculo</h1>
+        <p style="text-align: center;"><em>O que nossos leitores estão pensando sobre as últimas leituras.</em></p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Início</a>
+        <a href="livros.html">Livros</a>
+        <a href="autores.html">Autores</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+
+    <main>
+        <article class="resenha-card">
+            <h3>Sobre a coragem de Bentinho</h3>
+            <p>Gente, li <span class="livro-citado">Dom Casmurro</span> para o trabalho de literatura e buguei. O Machado de Assis é muito irônico! A gente passa o livro todo tentando entender a Capitu, mas no fim, percebi que o livro é mais sobre como o ciúme do Bentinho distorce tudo. É um clássico que parece que foi escrito hoje, super atual.</p>
+            <span class="autor-resenha">— Lucas S., 3º Ano B</span>
+        </article>
+
+        <article class="resenha-card">
+            <h3>Duna é bizarro de bom!</h3>
+            <p>Eu sempre achei que fantasia era só dragão e castelo, mas <span class="livro-citado">Duna</span> do Frank Herbert me mostrou um deserto gigante com política e ecologia. É denso, não vou mentir, mas a jornada do Paul Atreides é incrível. Se você curte Star Wars, precisa ler a origem de tudo aqui.</p>
+            <span class="autor-resenha">— Mariana L., 2º Ano A</span>
+        </article>
+
+        <article class="resenha-card">
+            <h3>A força de Torto Arado</h3>
+            <p>Li <span class="livro-citado">Torto Arado</span> por indicação da professora e fiquei sem palavras. O Itamar Vieira Junior escreve de um jeito que a gente sente o cheiro da terra e o peso da história das irmãs Bibiana e Belonísia. É um livro que todo brasileiro deveria ler para entender nossas raízes e lutas.</p>
+            <span class="autor-resenha">— Gabriel V., 3º Ano C</span>
+        </article>
+
+        <article class="resenha-card">
+            <h3>1984: O susto do ano</h3>
+            <p>O George Orwell me deixou com medo do meu celular rsrs. <span class="livro-citado">1984</span> mostra um mundo onde ninguém tem privacidade. O mais louco é pensar que ele escreveu isso há décadas e parece que estava prevendo as redes sociais e as fake news. É um soco no estômago, mas vale muito a pena.</p>
+            <span class="autor-resenha">— Beatriz F., 1º Ano B</span>
+        </article>
+
+        <article class="resenha-card">
+            <h3>O mundo mágico de Hogwarts</h3>
+            <p>Não adianta, <span class="livro-citado">Harry Potter</span> sempre vai ser meu lugar seguro. Reler J.K. Rowling agora, com mais maturidade, me fez ver que não é só sobre magia, mas sobre amizade e enfrentar nossos medos. A escrita é super fluida e os personagens parecem nossos amigos de escola.</p>
+            <span class="autor-resenha">— Ana Clara, 2º Ano C</span>
+        </article>
+    </main>
+
+    <footer>
+        <p style="text-align: center;"> 📚 &copy; 2026 - Círculo de Leitura. Todos os direitos reservados. 📚</p>
+    </footer>
+
+</body>
+</html>

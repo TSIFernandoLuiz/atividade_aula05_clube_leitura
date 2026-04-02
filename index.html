@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📜</text></svg>">
+    <title>Círculo de Leitura - Página Inicial</title>
+    <style>
+    
+        :root {
+            --fundo: #f4f1ea;    
+            --titulo: #4a3728;
+            --texto: #5d4a3b;
+            --detalhe: #8b5e3c;
+            --hover: #b08968;
+        }
+
+        body {
+            background-color: var(--fundo);
+            color: var(--texto);
+            font-family: 'Trebuchet MS', Helvetica, sans-serif;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px double var(--detalhe);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Georgia', serif;
+            color: var(--titulo);
+            font-weight: bold;
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 10px; }
+
+        nav {
+            background-color: var(--titulo);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        nav a {
+            color: var(--fundo);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--hover);
+        }
+        
+        p { text-align: justify; }
+
+        .apresentacao {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.05);
+            border-left: 10px solid var(--detalhe);
+        }
+
+        .bibliotecas-externas {
+            margin-top: 40px;
+            padding: 20px;
+            border: 1px dashed var(--detalhe);
+        }
+
+        a.externo {
+            color: var(--detalhe);
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Círculo de Leitura</h1>
+        <p style="text-align: center;"><em>"Um refúgio para quem encontra o mundo entre páginas."</em></p>
+    </header>
+
+    <nav>
+        <a href="pages/livros.html">Livros</a>
+        <a href="pages/autores.html">Autores</a>
+        <a href="pages/resenhas.html">Resenhas</a>
+        <a href="pages/contato.html">Contato</a>
+    </nav>
+
+    <main class="apresentacao">
+        <h2>Bem-vindo ao Clube</h2>
+        <p>O <strong>Círculo de Leitura</strong> nasceu da paixão pelo compartilhamento de histórias. Nossa missão é organizar um espaço onde a curadoria de obras clássicas e contemporâneas ajude você a encontrar sua próxima grande aventura literária.</p>
+        
+        <p>Acreditamos que a leitura não deve ser um ato solitário, mas um diálogo contínuo. Aqui, cada capítulo lido é uma semente para uma nova discussão. Explore nossas listas recomendadas e junte-se às nossas resenhas semanais.</p>
+    </main>
+
+    <section class="bibliotecas-externas">
+        <h3>Explorações Externas</h3>
+        <p>Para expandir seus horizontes, recomendamos visitar estas bibliotecas digitais:</p>
+        <ul>
+            <li><a href="https://biblion.org.br/" target="_blank" class="externo">Biblion</a> - A Biblioteca Gratuita de São Paulo</li>
+            <li><a href="https://archive.org/details/texts" target="_blank" class="externo">Internet Archive</a> - Acervo histórico mundial; livros gratuitos para download</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p style="text-align: center;"> 📚 &copy; 2026 - Círculo de Leitura. Todos os direitos reservados. 📚</p>
+    </footer>
+
+</body>
+</html>
